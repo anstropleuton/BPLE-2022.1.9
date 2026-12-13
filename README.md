@@ -1,11 +1,11 @@
-# BPLE Decompilation
+<p align="center"><img width=300 src="README/logo.png"></p>
+<h1 align="center" >BPLE Decompilation</h1>
+<p align="center">This repository contains a decompiled source code of BPLE by Miuna.</p>
 
-This repository contains a decompiled source code of BPLE by Miuna.
-
-This repository has been deviated slightly, it also contains several bug fixes and improvements without introducing new features. For more-or-less source code of the original BPLE, check out the first commit.
+>[!NOTE]
+>This repository has been deviated slightly, it also contains several bug fixes and improvements without introducing new features. For more-or-less source code of the original BPLE, check out the first commit.
 
 ## 2022.1.9
-
 The base of this repository has been started off with BPLE 2022.1.9, which is a beta version (so called "Technology Version"). For the previous release, check out my [BPLE 2022.1 Decompilation repository](https://github.com/anstropleuton/BPLE).
 
 This repository maintains changes made to that repository, as well as other changes specific to the Technology Version.
@@ -26,23 +26,23 @@ This repository maintains changes made to that repository, as well as other chan
     - Windows (x32 and x64)
     - Linux (x64)
     - Android (ARM32 and ARM64)
-- Clone this repository `git clone --depth=1 https://github.com/anstropleuton/BPLE-2022.1.9.git`
+- Clone this repository: `git clone --depth=1 https://github.com/anstropleuton/BPLE-2022.1.9.git`
 - Open the project from Unity
 - Build AssetBundles using my custom editor script menu BPLE > Bundle > All (or for the current build target such as Android)
 - Build with my custom editor script menu BPLE > Build > All (or for the current build target such as Android) \* \*\*
 - Enjoy :)))
 
-\*: If you want to build directly, you don't need to manually build the bundle.
-
-\*\*: You need the appropriate build support module for Unity for the target build platform.
+>[!TIP]
+>\*: If you want to build directly, you don't need to manually build the bundle.
+>
+>\*\*: You need the appropriate build support module for Unity for the target build platform.
 
 ## Pre-built Releases
 
-### WARNING!!!
-
-The builds of BPLE are ONLY officially released through Discord (and maybe, in the future, through Reddit). If you find BPLE outside of the Discord server (e.g., Itch.io), BEWARE! It might contain virus, malware, spyware, infostealer, adware or other bad stuff.
-
-It's best that you check for viruses before installing, including this one (just so you get a habit of it)!
+>[!WARNING]
+>The builds of BPLE are ONLY officially released through Discord (and maybe, in the future, through Reddit). If you find BPLE outside of the Discord server (e.g., Itch.io), BEWARE! It might contain virus, malware, spyware, infostealer, adware or other bad stuff.
+>
+>It's best that you check for viruses before installing, including this one (just so you get a habit of it)!
 
 Restrictions for distributing outside of our Discord server has been lifted, however, Discord server remains the ONLY trustred source for official and verified releases.
 
@@ -62,15 +62,15 @@ Please, feel free to fork this project and make your own modifications on top of
 
 Let us know what you did with the decompilation in our Discord server!
 
-[![BPLE Discord Server Invitation](./bple-discord-invite-banner.png)](https://discord.gg/JYrbsXX)
+<a href="https://discord.gg/JYrbsXX"><img width=405 alt="BPLE Discord Server Invitation" src="README/bple-discord-invite-banner.png"></a>
 
 Subscribe to our YouTube channel for great BPLE videos!
 
-[![BPLE YouTube Channel Subscription](./bple-youtube-subscribe-banner.png)](https://www.youtube.com/@BadPiggiesTBar)
+<a href="https://www.youtube.com/@BadPiggiesTBar"><img width=405 alt="BPLE YouTube Channel Subscription" src="README/bple-youtube-subscribe-banner.png"></a>
 
 Check out our Reddit subreddit for creations!
 
-[![BPLE Reddit Subreddit Invitation](./bple-reddit-join-banner.png)](https://www.reddit.com/r/bpmle)
+<a href="https://www.reddit.com/r/bpmle"><img width=405 alt="BPLE Reddit Subreddit Invitation" src="README/bple-reddit-join-banner.png"></a>
 
 ## Tutorials
 
